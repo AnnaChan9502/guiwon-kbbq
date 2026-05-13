@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Guiwon Korean BBQ Guide</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f5f5f5;
+      color: #222;
+      line-height: 1.7;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: auto;
+      padding: 20px;
+    }
+
+    .hero {
+      background: #111;
+      color: white;
+      padding: 50px 30px;
+      border-radius: 20px;
+      text-align: center;
+      margin-bottom: 25px;
+    }
+
+    .hero h1 {
+      font-size: 42px;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      color: #ddd;
+    }
+
+    .card {
+      background: white;
+      border-radius: 18px;
+      padding: 28px;
+      margin-bottom: 20px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    }
+
+    h2 {
+      margin-bottom: 18px;
+      color: #b40000;
+      font-size: 28px;
+    }
+
+    h3 {
+      margin-top: 18px;
+      margin-bottom: 8px;
+      font-size: 20px;
+    }
+
+    ul {
+      padding-left: 22px;
+    }
+
+    li {
+      margin-bottom: 10px;
+    }
+
+    .menu-item {
+      display: flex;
+      justify-content: space-between;
+      padding: 10px 0;
+      border-bottom: 1px solid #eee;
+      gap: 15px;
+    }
+
+    .menu-item:last-child {
+      border-bottom: none;
+    }
+
+    .item-name {
+      font-weight: bold;
+    }
+
+    .korean {
+      color: #777;
+      font-size: 14px;
+    }
+
+    .price {
+      font-weight: bold;
+      white-space: nowrap;
+    }
+
+    .tip {
+      background: #fff3cd;
+      border-left: 6px solid #ff9800;
+      padding: 18px;
+      border-radius: 12px;
+      margin-top: 18px;
+    }
+
+    .footer {
+      text-align: center;
+      padding: 30px 10px;
+      color: #777;
+      font-size: 14px;
+    }
+
+    .highlight {
+      color: #b40000;
+      font-weight: bold;
+    }
+
+    @media (max-width: 600px) {
+      .hero h1 {
+        font-size: 32px;
+      }
+
+      .menu-item {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <div class="hero">
+      <h1>GUIWON Korean BBQ</h1>
+      <p>Traditional Korean Charcoal Barbecue Since 2002</p>
+    </div>
+
+    <div class="card">
+      <h2>About Our Restaurant</h2>
+
+      <ul>
+        <li>Guiwon first opened in 2002 near Kyungsung University and became a well-known local restaurant until 2013. In 2014, we moved to our current location.</li>
+
+        <li>We continue to preserve our traditional style and always serve our guests with carefully selected high-quality ingredients.</li>
+
+        <li>We are not a franchise restaurant. All ingredients and dishes are personally selected and prepared by our restaurant.</li>
+
+        <li>We only use premium domestic Korean pork, homemade soybean paste (doenjang), Korean kimchi, and Korean rice.</li>
+
+        <li>Our barbecue is cooked using a charcoal heating system that removes excess fat, creating a cleaner and lighter taste. Since the meat is cooked in the kitchen, customers can enjoy the meal comfortably without smoke or having to grill it themselves.</li>
+
+        <li>Because we use an indirect heating method instead of direct flames, there is less smoke and fine dust.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>Recommended Course for Enjoying Guiwon BBQ</h2>
+
+      <ol style="padding-left: 22px;">
+        <li style="margin-bottom: 12px;">
+          Start with our fresh pork cuts:
+          <span class="highlight">Samgyeopsal (Pork Belly), Hangjeongsal (Pork Neck), and Gabrisal (Pork Shoulder)</span>.
+        </li>
+
+        <li style="margin-bottom: 12px;">
+          Next, enjoy our grilled makchang.
+        </li>
+
+        <li>
+          Finish your meal with our spicy red pepper paste pork belly and bibim rice for the full Guiwon experience.
+        </li>
+      </ol>
+
+      <div class="tip">
+        <strong>Tip:</strong> Since grilling takes time, you can order your next meat dish in advance so you can continue eating without waiting.
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Main BBQ Menu</h2>
+
+      <div class="menu-item">
+        <div>
+          <div class="item-name">Fresh Pork Belly (130g)</div>
+          <div class="korean">생삼겹살</div>
+        </div>
+        <div class="price">₩12,000</div>
+      </div>
+
+      <div class="menu-item">
+        <div>
+          <div class="item-name">Spicy Red Pepper Paste Pork Belly (130g)</div>
+          <div class="korean">고추장생삼겹</div>
+        </div>
+        <div class="price">₩13,000</div>
+      </div>
+
+      <div class="menu-item">
+        <div>
+          <div class="item-name">Pork Neck (120g)</div>
+          <div class="korean">항정살</div>
+        </div>
+        <div class="price">₩14,000</div>
+      </div>
+
+      <div class="menu-item">
+        <div>
+          <div class="item-name">Pork Shoulder Cut (120g)</div>
+          <div class="korean">가브리살</div>
+        </div>
+        <div class="price">₩13,000</div>
+      </div>
+
+      <div class="menu-item">
+        <div>
+          <div class="item-name">Grilled Makchang (130g)</div>
+          <div class="korean">막창구이</div>
+        </div>
+        <div class="price">₩11,000</div>
+      </div>
+
+      <p style="margin-top: 18px; color: #b40000; font-weight: bold;">
+        Spicy red pepper paste seasoning can be added to any meat for an additional ₩1,000.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>Side Menu</h2>
+
+      <div class="menu-item">
+        <div>
+          <div class="item-name">Grilled Shrimp (10 pieces)</div>
+          <div class="korean">새우구이</div>
+        </div>
+        <div class="price">₩10,000</div>
+      </div>
+
+      <div class="menu-item">
+        <div>
+          <div class="item-name">Assorted Grilled Mushrooms</div>
+          <div class="korean">모듬버섯구이</div>
+        </div>
+        <div class="price">₩6,000</div>
+      </div>
+
+      <div class="menu-item">
+        <div>
+          <div class="item-name">Steamed Egg</div>
+          <div class="korean">계란찜</div>
+        </div>
+        <div class="price">₩2,000</div>
+      </div>
+
+      <div class="menu-item">
+        <div>
+          <div class="item-name">Extra Crab Innards Sauce</div>
+          <div class="korean">게장추가</div>
+        </div>
+        <div class="price">₩2,000</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Meals</h2>
+
+      <div class="menu-item">
+        <div>
+          <div class="item-name">Fried Rice on Iron Plate</div>
+          <div class="korean">철판볶음밥</div>
+        </div>
+        <div class="price">₩2,000</div>
+      </div>
+
+      <div class="menu-item">
+        <div>
+          <div class="item-name">Bibim Rice</div>
+          <div class="korean">비빔공기밥</div>
+        </div>
+        <div class="price">₩2,000</div>
+      </div>
+
+      <div class="menu-item">
+        <div>
+          <div class="item-name">Cold Noodles</div>
+          <div class="korean">물냉면</div>
+        </div>
+        <div class="price">₩6,000</div>
+      </div>
+
+      <div class="menu-item">
+        <div>
+          <div class="item-name">Spicy Mixed Cold Noodles</div>
+          <div class="korean">비빔냉면</div>
+        </div>
+        <div class="price">₩6,000</div>
+      </div>
+
+      <div class="menu-item">
+        <div>
+          <div class="item-name">Beef Noodle Soup</div>
+          <div class="korean">소국수면</div>
+        </div>
+        <div class="price">₩6,000</div>
+      </div>
+
+      <div class="menu-item">
+        <div>
+          <div class="item-name">Doenjang Ramen</div>
+          <div class="korean">된장라면</div>
+        </div>
+        <div class="price">₩6,000</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Drinks</h2>
+
+      <div class="menu-item">
+        <div>
+          <div class="item-name">Soju</div>
+          <div class="korean">소주</div>
+        </div>
+        <div class="price">₩5,000</div>
+      </div>
+
+      <div class="menu-item">
+        <div>
+          <div class="item-name">Beer</div>
+          <div class="korean">맥주</div>
+        </div>
+        <div class="price">₩5,000</div>
+      </div>
+
+      <div class="menu-item">
+        <div>
+          <div class="item-name">Soft Drinks</div>
+          <div class="korean">음료수</div>
+        </div>
+        <div class="price">₩2,000</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Ingredient Origins</h2>
+
+      <ul>
+        <li>Pork, kimchi, rice, and soybean paste: Korea</li>
+        <li>Makchang: Canada / USA</li>
+        <li>Blue crab: China</li>
+        <li>Shrimp: Vietnam</li>
+      </ul>
+    </div>
+
+    <div class="footer">
+      Thank you for visiting GUIWON Korean BBQ.<br>
+      We hope you enjoy your meal.
+    </div>
+
+  </div>
+</body>
+</html>
